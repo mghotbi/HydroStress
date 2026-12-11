@@ -1,132 +1,177 @@
-# DualStress 
-Compound Redox Stress in Plants: Convergent Mechanisms of Enzymatic and Genetic Dysregulation
-Introduction
-
-Plants are evolutionarily wired to buffer single environmental stressors-drought, heat, flooding, or pathogen attack—through compartmentalized redox control. However, when multiple stressors coincide, the balance among reactive oxygen (ROS), nitrogen (RNS), and sulfur species (RSS) collapses into a nitro-oxidative and electrophilic storm. The overlapping signaling networks of these molecules, while essential under mild stress, become maladaptive when electron demand, metabolic flux, and antioxidant capacity diverge.
-
-Compound stress thus represents not a sum, but an emergent oxidative state, where redox buffering is exceeded, peroxynitrite (ONOO⁻) formation accelerates, and enzymes, transcripts, and signaling cascades undergo irreversible modification. Each stress combination imposes distinct biochemical signatures“redox fingerprints” through specific convergence of metabolic, enzymatic, and gene-regulatory events.
-
-Here we first discuss an individual stressor 
-
-#  Abiotic stress
- **Background and Aim**  
-Climate change is intensifying rainfall extremes in major maize-growing regions, increasing the likelihood of **flooding ** stress that disrupts redox balance and undermines yield stability<sup>5,12</sup>.  
-While maize responses to individual stresses are well studied, the coordination of **redox buffering between plant genotype and rhizosphere microbiome** under stress remains poorly understood<sup>38,82</sup>.  
-Repeated domestication and breeding have eroded both genetic and microbial diversity<sup>4,17</sup>, weakening ancestral plant-microbe alliances crucial for oxidative resilience.  
-
-Our preliminary work therefore aimed to:  
-1. Quantify how flooding stress alters **soil redox chemistry**, **volatile organic compound (VOC) signaling**, and **rhizosphere microbial structure** along the maize domestication gradient.  
-2. Identify **microbial and functional gene signatures** (*nosZ*, *acdS*) linked to redox homeostasis and stress tolerance.
-
----
-
-##  Method
-
-A factorial greenhouse experiment evaluated **10 genotypes** spanning the domestication continuum, from *Zea mays ssp. parviglumis* (wild progenitor), *Zea diploperennis* (wild relative), and landraces (Mexican & American) to modern inbreds and an F₁ hybrid.  
-
-**Treatments:**  
--  Control  
-- 💧 Flooding  
-
-**Measurements:**  
-- Plant performance: biomass, SPAD chlorophyll index  
-- Soil chemistry: pH, Eh, nutrients (Fe²⁺, Mn²⁺, NH₄⁺, NO₃⁻)  
-- VOCs: analyzed via SPME-GC-MS  
-- Rhizosphere microbiome: 16S, ITS2, *nosZ*, *acdS* sequencing  
-
-Data were processed with **[DspikeIn](https://github.com/mghotbi/DspikeIn)**<sup>83</sup>, and community structure assessed via **PERMANOVA** and **co-abundance networks**<sup>84</sup>.  
-**Generalized additive models (GAMs)**<sup>85</sup> tested domestication and treatment effects.  
-Cross-domain integration was performed using **mixOmics/DIABLO**<sup>79</sup> to link microbial, soil, plant, and VOC datasets.
-
----
-
-##  Results and Discussion
-
-###  Soil Redox and Nutrient Shifts
-Flooding markedly **reduced redox potential**, inducing reductive dissolution of Fe(III) and Mn(IV) oxides and accumulation of Fe²⁺, Mn²⁺, and NH₄⁺, while NO₃⁻ declined, indicating enhanced **denitrification** and weakened buffering capacity.
-
-
-<p align="center"> <img width="538" height="653" alt="Soil and plant trait dynamics along maize domestication" src="https://github.com/user-attachments/assets/722cc489-2505-4042-bd2f-d93fe3d4f466" /> </p> <p align="center"> <em><b>Figure.1 </b> Soil physicochemical properties and plant chlorophyll content (SPAD) across the maize domestication gradient under control and flooding conditions. Data illustrate shifts in nutrient availability and plant performance from wild progenitors to modern hybrids, reflecting progressive optimization of redox and nutrient dynamics. </em> </p>
-
-
-Wild and landrace maize retained higher chlorophyll content under flooding stress, reflecting **more efficient photosynthetic performance and antioxidant capacity**.  
-Modern inbreds and hybrids exhibited **reduced chlorophyll retention**, consistent with diminished stress tolerance and weakened redox homeostasis.
-
----
-
-###  Volatile Signaling and Genotype Responses
-Wild and landrace genotypes emitted a broader and richer blend of stress volatiles (e.g., **trans-α-bergamotene**, **(E)-β-farnesene**, **caryophyllene**, **indole**) than modern lines, supporting **semiochemical** signaling and **microbe-mediated communication**<sup>5,86</sup>.  
-However, VOC spectra alone could not explain resilience differences, emphasizing the need for **direct ROS/RNS phenotyping**.
-
-
-<p align="center"> <img width="500" height="910" alt="Volatile organic compound profiles across domestication and flooding" src="https://github.com/user-attachments/assets/300c21ad-cda6-4068-91d2-86b44b68c3ba" /> </p> <p align="center"> <em><b>Figure.2 </b> Volatile organic compound (VOC) emission profiles across the maize domestication gradient under control and flooding conditions. The heatmap shows relative emission intensities of individual VOCs (rows) across genotypes (columns). Flooding markedly alters both the abundance and diversity of emitted compounds, with wild and landrace maize maintaining broader and more complex VOC repertoires compared to modern hybrids. </em> </p>
-Domestication gradient: Wild progenitor → Wild relative → Mexican landrace → American landrace → Inbred landrace → Inbred modern → Conventional hybrid
-
-
-###  Microbial and Functional Responses
-Wild and landrace maize maintained higher chlorophyll content and distinct microbial profiles.  
-PERMANOVA confirmed significant **genotype × treatment** effects on both bacterial/archaeal and fungal communities.  
-Fungal richness and *nosZ*/*acdS* gene abundance **declined along domestication**, revealing erosion of redox-buffering microbial functions.
-
+<h1 align="center">HydroStress</h1>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f6ee1e8f-36bd-4eb8-85dd-a3248e9558cc" width="80%" alt="PCoA and functional gene trends (nosZ, acdS)">
+  <b>Flooding, domestication and the redox system of the maize rhizosphere</b><br>
+  Soil redox chemistry, leaf chlorophyll and rhizosphere microbiome of ten <i>Zea</i> genotypes, from wild teosinte to a modern hybrid
 </p>
 
 <p align="center">
-  <em><b>Figure.3 </b> (A) PCoA of bacterial (16S) and fungal (ITS) communities showing clear separation by treatment (T) and domestication (D).  
-  (B) Relative abundance of *nosZ* (denitrifiers), *acdS* (ACC deaminase producers), 16S rRNA (bacterial), and ITS (fungal) genes modeled using GAMs (±95% CI).  
-  (C) Core fungal families (≥80% prevalence, ≥10 reads) across maize domestication groups and stress treatments.</em>
+  <img alt="R" src="https://img.shields.io/badge/R-%E2%89%A5%204.3-1F5A4E">
+  <img alt="Python" src="https://img.shields.io/badge/Python-%E2%89%A5%203.10-3F8F78">
+  <img alt="Data" src="https://img.shields.io/badge/data-preliminary%20experiment-CDBB6A">
+  <img alt="Licence" src="https://img.shields.io/badge/licence-all%20rights%20reserved-9C3B26">
 </p>
 
-
-Wild and landrace genotypes supported distinct bacterial and fungal assemblages under DualStress, with higher *nosZ* (denitrification) and *acdS* (ACC deaminase) abundance compared to inbreds and hybrids.  
-This pattern suggests that **ancestral maize lines retain stronger microbial partners for redox regulation and stress mitigation**, whereas modern breeding has led to **simplified, functionally constrained microbiomes**.
-
-
-
-Network analyses showed that **wild maize harbored hub-rich, highly connected microbiomes**, whereas hybrids exhibited **simplified and redundant networks**.
-
-##  Network Complexity and Functional Connectivity
-
-<p align="center"> <img width="782" height="457" alt="Microbial network topology across maize domestication" src="https://github.com/user-attachments/assets/39f1c117-bfed-4d51-b53e-4fc34fdb4505" /> </p> <p align="center"> <em><b>Figure 4.</b> Ancestral genotypes maintain dense and functionally integrated microbial networks. Wild and landrace maize exhibit highly connected, hub-rich communities with elevated degree, closeness, and effective size, whereas inbreds and hybrids display simplified, fragmented structures with reduced centrality and modularity. The progressive loss of network connectivity reflects the erosion of cooperative microbial interactions underpinning redox buffering and stress resilience.</em> </p>
-
-Network analyses revealed that **ancestral genotypes maintain dense microbial interaction networks** with high harmonic centrality and node connectivity, supporting robust redox regulation.  
-In contrast, **modern hybrids exhibit fragmented and less connected networks**, suggesting a loss of functional redundancy and cooperative buffering capacity.  
-These results indicate that **network complexity is a key ecological signature of oxidative resilience** across maize evolution.
-
 ---
 
-###  Cross-Domain Integration and Redox-Active Taxa
+## Overview
 
-<p align="center"> <img width="673" height="648" alt="DIABLO cross-domain integration of plant, soil, microbial, and VOC data" src="https://github.com/user-attachments/assets/3fe69122-781f-4c02-92ff-0bf9e096f2d0" /> </p> <p align="center"> <em><b>Figure 5.</b> Multi-omics integration using DIABLO reveals cross-domain linkages among microbial, soil, plant, and VOC datasets under combined stress. Positive (red) and negative (blue) correlations highlight coordinated regulation of redox-active features across trophic levels. Notably, an <i>Anaeromyxobacter</i> ASV co-varied with Fe²⁺ and Mn²⁺ concentrations, indicating its role in Fe-N coupled redox buffering and oxidative stress mitigation.</em> </p>
+Waterlogging drives soil from oxic to reducing conditions within days. Microbial respiration then uses nitrate, Mn and Fe oxides in turn as electron acceptors, and the root is exposed to hypoxia, reduced metals and, after drainage, a burst of reactive oxygen species. Whether domestication changed how the maize holobiont copes with this sequence is not known.
 
+This repository holds the data, code and figures of a mesocosm experiment that asked two questions:
 
-Cross-domain integration uncovered tight coupling among plant physiology, soil redox chemistry, and microbiome structure.
-An Anaeromyxobacter ASV exhibited strong covariance with Fe²⁺ and Mn²⁺ levels, implicating it in metal- and nitrogen-linked redox regulation.
-These findings demonstrate that oxidative resilience in maize arises from genotype × microbiome × environment interactions that collectively stabilize rhizosphere redox homeostasis.
+1. Which components of the soil–plant–microbiome system differ along the maize domestication gradient?
+2. Which of them respond differently to flooding?
 
+Every number below is computed by the scripts in [`analysis/`](analysis) from the files in [`data/`](data). Running them reproduces the tables in [`results/`](results) and the figures in [`figures/`](figures).
 
----
+## Experimental design
 
-### 🌾 Conclusions
+Ten genotypes in seven domestication classes were grown in pots of field soil, either drained (control) or flooded. There were 4–6 pots per genotype and treatment, and 4–5 for soil chemistry. Plants, rhizosphere soil and leaf chlorophyll were sampled once, at the end of the flooding period.
 
+<p align="center">
+  <img src="figures/Fig1_experimental_design.png" width="92%" alt="Design of the experiment: ten genotypes in seven classes, drained or flooded">
+</p>
+<p align="center"><sub><b>Figure 1 | Design of the experiment.</b> <b>a</b>, Ten genotypes in seven classes along the domestication and breeding gradient. <b>b</b>, Treatments. Created in BioRender. Ghotbi, M. (2026) https://BioRender.com/6ks0ppz.</sub></p>
 
-Ancestral genotypes retain stronger antioxidant signaling and microbially mediated stress-buffering networks.  
+| Code | Accession | Name | Taxon | Class | Rank |
+|:---:|:---|:---|:---|:---|:---:|
+| G1 | Ames 21809 | I.A. 29 | *Z. mays* ssp. *parviglumis* | Wild progenitor | 0 |
+| G2 | Ames 21789 | I.A. 8 | *Z. mays* ssp. *parviglumis* | Wild progenitor | 0 |
+| G3 | PI 615697 | Iltis 30919 | *Z. nicaraguensis* | Wild relative | 1 |
+| G4 | PI 566673 | Maicillo | *Z. mays* ssp. *mexicana* | Wild relative | 1 |
+| G5 | PI 484099 | Michoacán 351 | *Z. mays* ssp. *mays* | Mexican landrace | 2 |
+| G6 | PI 218175 | Moencopi Pueblo | *Z. mays* ssp. *mays* | American landrace | 3 |
+| G7 | PI 414182 | A Native Texas Dent | *Z. mays* ssp. *mays* | American landrace | 3 |
+| G8 | Ames 30533 | MR19 (Santo Domingo) | *Z. mays* ssp. *mays* | Inbred landrace | 4 |
+| G9 | PI 601321 | PHJ40 | *Z. mays* ssp. *mays* | Modern inbred | 5 |
+| G10 | DKC68-24 | DKC68-24 (DEKALB, Bayer) | *Z. mays* ssp. *mays* | Conventional hybrid | 6 |
 
-Domestication has simplified the rhizosphere, reducing **microbial network complexity** and **functional diversity** essential for oxidative resilience.  
+Accessions G1–G9 come from the USDA National Plant Germplasm System. The same table is in [`data/genotypes.csv`](data/genotypes.csv).
 
+> The experiment was a full factorial that also included leaf herbivory by fall armyworm (*Spodoptera frugiperda*) larvae, alone and combined with flooding. Herbivory had no detectable effect on soil chemistry, leaf chlorophyll or the rhizosphere community (P ≥ 0.05). The analyses here therefore use the control and flooding treatments; the data files contain all four.
 
+## Main results
 
----
+### Soil redox chemistry
 
-## 📂 Data Availability
+- **Under control, rhizosphere nitrate declined and ammonium rose from wild to modern genotypes.**
+  - Nitrate: ρ = −0.82, P = 0.006.
+  - Ammonium: ρ = +0.74, P = 0.018.
+  - Extractable Fe and Mn showed no trend along the gradient.
+- **Flooding produced the same reductive shift in every genotype** (all P < 0.001):
+  - extractable Fe rose by 47% and Mn about four-fold;
+  - NH₄–N rose by 73% and NO₃–N fell by 65%.
 
- data supporting this study are available :  
+<p align="center">
+  <img src="figures/Fig2_soil_redox.png" width="96%" alt="Extractable Fe, Mn, ammonium and nitrate along the domestication gradient">
+</p>
+<p align="center"><sub><b>Figure 2 | Rhizosphere redox chemistry along the domestication gradient.</b> Extractable Fe (<b>a</b>), Mn (<b>b</b>), NH₄–N (<b>c</b>) and NO₃–N (<b>d</b>), in mg kg⁻¹. Black open circles, control; blue filled circles, flooding. Small dots are pots; symbols are genotype means ± s.e.m. Lines and bands are generalised additive models with 95% confidence intervals, solid where the trend is significant. ρ is the exact Spearman correlation of genotype means with domestication rank (n = 10). Tiles show the domestication class, coloured as in Figure 1.</sub></p>
 
-© 2025 Mitra Ghotbi. All rights reserved.
-The data contained herein remain the intellectual property of the author.
-Requests for access or collaboration should be directed to the author.
+### Leaf chlorophyll
 
- [**Dataset**](https://drive.google.com/drive/folders/1jFDAiELmzVlpS2oloEV73UagBMa4jPuP?usp=sharing)
+- **Under control, leaf chlorophyll (SPAD) declined from wild to modern genotypes,** by about 9% per domestication class (P < 0.001). The trend held when any one genotype was left out.
+- **Flooding lowered SPAD by 18%,** but this penalty did not separate the domestication classes.
 
+<p align="center">
+  <img src="figures/Fig3_leaf_chlorophyll.png" width="58%" alt="Leaf chlorophyll index along the domestication gradient">
+</p>
+<p align="center"><sub><b>Figure 3 | Leaf chlorophyll declines along the domestication gradient.</b> SPAD index of the ten genotypes, ordered from wild to modern. WP, wild progenitor; WR, wild relative; ML, Mexican landrace; AL, American landrace; IL, inbred landrace; MI, modern inbred; CH, conventional hybrid. Symbols as in Figure 2.</sub></p>
+
+### Rhizosphere microbiome
+
+- **Richness under control followed the domestication ranking, but in opposite directions:**
+  - modern lines hosted more bacterial amplicon variants (ρ = +0.86, P = 0.003);
+  - they hosted fewer variants of the redox-related genes *nosZ* (ρ = −0.79, P = 0.009) and *acdS* (ρ = −0.65, P = 0.045).
+
+  This points to a selective narrowing of these functional guilds, not a general loss of diversity.
+- **Flooding was the strongest factor,** explaining 26% of bacterial and 6% of fungal community variation.
+- **Domestication class mattered under control.** Class and its interaction with flooding explained a further 18% (bacteria) and 15% (fungi). The class effect was present under control and not detectable under flooding.
+- **Flooding displaced the bacterial community of modern lines about twice as far as that of wild lines.** The Bray–Curtis distance between control and flooding centroids was 0.18–0.19 in modern lines, against 0.08–0.10 in wild lines (ρ = +0.87, P = 0.002).
+
+<p align="center">
+  <img src="figures/Fig4_rhizosphere_microbiome.png" width="96%" alt="Richness, variance partition and flooding shift of the rhizosphere microbiome">
+</p>
+<p align="center"><sub><b>Figure 4 | Domestication shapes the rhizosphere microbiome, its redox-related guilds and its resistance to flooding.</b> <b>a–c</b>, Richness under control, as the expected number of amplicon sequence variants at equal sequencing depth, for the 16S community (<b>a</b>), <i>nosZ</i> (<b>b</b>) and <i>acdS</i> (<b>c</b>). <b>d</b>, Community variation explained by each factor (sequential PERMANOVA, genus-level Bray–Curtis dissimilarity). Class terms are tested exactly over all 3,150 regroupings of the genotypes into classes; flooding is tested by permuting samples within genotype. Hatched bars, P ≥ 0.05. <b>e</b>, Shift of the 16S community of each genotype under flooding.</sub></p>
+
+### What these data cannot show
+
+- **Recovery:** plants and soil were sampled once, at the end of flooding, so recovery after drainage was not measured.
+- **Cause and effect:** every pot contained a living microbiome, so no effect can be attributed to the microbiome itself.
+- **Absolute abundances:** community data are relative abundances, and amplicon variants give neither the abundance nor the expression of a gene.
+- **Oxidation states:** extractable Fe and Mn are totals and do not give the oxidation state.
+
+## Statistical approach
+
+Domestication is a property of the genotype, not of the pot, so the genotype is the unit for every test of the gradient.
+
+- **Correlations with domestication rank** use the ten genotype means. P values are exact, from all 3,628,800 orderings of the ten values, because the ranking has ties.
+- **Class effects** in community composition are tested by regrouping genotypes, not pots: all 3,150 ways of forming classes of the observed sizes.
+- **Flooding effects** are tested by permuting samples within genotype.
+- **Mixed models** on sample values, with genotype as a random effect, confirm the richness trends: P = 0.019, 0.002 and 0.013, all below 0.05 after Benjamini–Hochberg correction.
+- **Smooth trends** in Figures 2 and 3 are generalised additive models of pot values, with genotype as a random effect.
+
+More detail is in [`docs/methods.md`](docs/methods.md).
+
+## Repository structure
+
+```
+HydroStress/
+├── data/
+│   ├── genotypes.csv            accessions, taxa, classes and domestication rank
+│   ├── soil_data.csv            rhizosphere soil chemistry, one row per pot
+│   ├── plant_data.csv           SPAD and shoot dry biomass, one row per plant
+│   ├── voc_data.csv             leaf volatile organic compounds, one row per plant
+│   └── sequences/               phyloseq objects: 16S, ITS, nosZ, acdS amplicons
+├── analysis/
+│   ├── R/                       community statistics, mixed models, GAMs
+│   └── python/                  exact rank tests and figures
+├── results/                     tables written by the analysis scripts
+├── figures/                     Figures 1–4 (PNG and PDF)
+└── docs/
+    ├── data_dictionary.md       every column of every data file
+    └── methods.md               sampling, sequencing and statistics
+```
+
+## Reproducing the analysis
+
+Run from the repository root, in this order:
+
+```bash
+Rscript analysis/R/01_microbiome.R                      # variance partition, flooding shift, richness
+Rscript analysis/R/02_richness_mixed_models.R           # mixed-model check of the richness trends
+Rscript analysis/R/03_soil_plant_gams.R                 # GAMs for soil chemistry and SPAD
+python  analysis/python/01_exact_spearman_soil_plant.py # exact rank tests, Figures 2 and 3
+python  analysis/python/02_exact_spearman_microbiome.py # exact rank tests, Figure 4
+python  analysis/python/03_figures.py                   # Figures 2-4
+```
+
+| Language | Version | Packages |
+|:---|:---|:---|
+| R | ≥ 4.3 | phyloseq (Bioconductor), vegan, mgcv, lme4, lmerTest |
+| Python | ≥ 3.10 | numpy, pandas, scipy, matplotlib |
+
+Script `01_microbiome.R` runs 9,999 permutations per marker and takes a few minutes. The exact rank tests build a table of 3.6 million orderings and need about 300 MB of memory. Permutation P values use fixed random seeds, so results are identical between runs.
+
+## Exploratory data
+
+The data set also contains leaf volatile organic compounds (`voc_data.csv`), measured by SPME–GC–MS. Microbial co-occurrence networks and a multi-block integration (DIABLO) were explored in earlier versions of this repository. These analyses suggested hypotheses but are not presented as results. In particular, the networks were built from groups with different sample numbers, and network size depends on sample number.
+
+## Related work
+
+The spike-in normalisation used for absolute quantification in follow-up work is implemented in the Bioconductor package [DspikeIn](https://github.com/mghotbi/DspikeIn). Redox recovery indices are implemented in the CRAN package [HRRI](https://cran.r-project.org/package=HRRI).
+
+## Citation
+
+Ghotbi, M. *et al.* HydroStress: flooding, domestication and the redox system of the maize rhizosphere. Unpublished data, https://github.com/mghotbi/HydroStress (2026).
+
+Machine-readable citation metadata are in [`CITATION.cff`](CITATION.cff).
+
+## Licence
+
+Copyright © 2025–2026 Mitra Ghotbi. All rights reserved. The data and code may be viewed and run to check the results shown here. Any other use, including reuse in publications, requires written permission (see [`LICENSE`](LICENSE)).
+
+## Contact
+
+**Mitra Ghotbi**, Botanical Institute and Institute of Plant Nutrition and Soil Science, Kiel University, Germany
+ORCID [0000-0001-9185-9993](https://orcid.org/0000-0001-9185-9993)

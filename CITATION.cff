@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you refer to these data or results, please cite them as below and contact the author before any reuse."
+title: "HydroStress: flooding, domestication and the redox system of the maize rhizosphere"
+type: dataset
+authors:
+  - family-names: Ghotbi
+    given-names: Mitra
+    orcid: "https://orcid.org/0000-0001-9185-9993"
+    affiliation: "Kiel University, Germany"
+repository-code: "https://github.com/mghotbi/HydroStress"
+license-url: "https://github.com/mghotbi/HydroStress/blob/Rhizosphere/LICENSE"
+keywords:
+  - maize
+  - domestication
+  - teosinte
+  - flooding
+  - waterlogging
+  - rhizosphere microbiome
+  - soil redox
+  - nosZ
+  - acdS
+date-released: "2026-12-12"
