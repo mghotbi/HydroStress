@@ -1,0 +1,26 @@
+== acdS genera averaging >= 1% of reads: control vs flooding ==
+              genus clr_effect        P        q
+         Acidovorax   -1.66546 8.18e-06 0.000115
+        Methylibium   -1.54569 3.48e-05 0.000243
+         Variovorax   -2.16336 1.05e-04 0.000490
+          Agromyces    1.10070 8.33e-03 0.024770
+        Polaromonas   -1.45241 8.85e-03 0.024770
+       Actinoplanes    1.21900 1.64e-02 0.032748
+  Saccharopolyspora    0.94958 1.51e-02 0.032748
+        Tetrasphera    0.82912 1.06e-01 0.186047
+        Pseudomonas   -0.49254 3.58e-01 0.500639
+       Streptomyces    0.11367 3.57e-01 0.500639
+      Modestobacter    0.31832 4.81e-01 0.611967
+      Saccharothrix    0.22510 5.70e-01 0.665546
+       Burkholderia    0.13157 6.56e-01 0.705994
+ unclassified_genus    0.00796 9.87e-01 0.987060
+
+== class-weighted means drawn in Fig. 4f (%) ==
+Acidovorax         control  17.30  flooding   8.55  ratio 2.02
+Methylibium        control   9.68  flooding   4.31  ratio 2.24
+Variovorax         control   3.99  flooding   1.50  ratio 2.66
+Agromyces          control   5.18  flooding  13.05  ratio 0.40
+Saccharopolyspora  control   3.78  flooding   5.24  ratio 0.72
+
+== Saccharopolyspora along the gradient, control, CLR genotype means ==
+rho -0.855  P 0.0035  (n = 10 genotypes)

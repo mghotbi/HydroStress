@@ -1,0 +1,232 @@
+"sample","Genotype","Class","Treatment","Flooding","Herbivory","reads"
+"G1C1L001","G1","Wild progenitor","Control","Drained","No herbivory",46944
+"G1C2L001","G1","Wild progenitor","Control","Drained","No herbivory",20523
+"G1C3L001","G1","Wild progenitor","Control","Drained","No herbivory",49895
+"G1C4L001","G1","Wild progenitor","Control","Drained","No herbivory",60419
+"G1C5L001","G1","Wild progenitor","Control","Drained","No herbivory",48203
+"G1C6L001","G1","Wild progenitor","Control","Drained","No herbivory",37851
+"G1F1L001","G1","Wild progenitor","Flooding","Flooded","No herbivory",44135
+"G1F2L001","G1","Wild progenitor","Flooding","Flooded","No herbivory",40215
+"G1F3L001","G1","Wild progenitor","Flooding","Flooded","No herbivory",69804
+"G1F4L001","G1","Wild progenitor","Flooding","Flooded","No herbivory",38219
+"G1F5L001","G1","Wild progenitor","Flooding","Flooded","No herbivory",37804
+"G1F6L001","G1","Wild progenitor","Flooding","Flooded","No herbivory",37995
+"G1FH1L001","G1","Wild progenitor","Dual stress","Flooded","Herbivory",44705
+"G1FH2L001","G1","Wild progenitor","Dual stress","Flooded","Herbivory",44183
+"G1FH3L001","G1","Wild progenitor","Dual stress","Flooded","Herbivory",41074
+"G1FH4L001","G1","Wild progenitor","Dual stress","Flooded","Herbivory",49948
+"G1FH5L001","G1","Wild progenitor","Dual stress","Flooded","Herbivory",66691
+"G1FH6L001","G1","Wild progenitor","Dual stress","Flooded","Herbivory",26831
+"G1H1L001","G1","Wild progenitor","Herbivory","Drained","Herbivory",56631
+"G1H2L001","G1","Wild progenitor","Herbivory","Drained","Herbivory",44916
+"G1H3L001","G1","Wild progenitor","Herbivory","Drained","Herbivory",30561
+"G1H4L001","G1","Wild progenitor","Herbivory","Drained","Herbivory",27762
+"G1H5L001","G1","Wild progenitor","Herbivory","Drained","Herbivory",40625
+"G1H6L001","G1","Wild progenitor","Herbivory","Drained","Herbivory",54806
+"G2C1L001","G2","Wild progenitor","Control","Drained","No herbivory",19260
+"G2C2L001","G2","Wild progenitor","Control","Drained","No herbivory",37296
+"G2C3L001","G2","Wild progenitor","Control","Drained","No herbivory",21855
+"G2C4L001","G2","Wild progenitor","Control","Drained","No herbivory",24381
+"G2C5L001","G2","Wild progenitor","Control","Drained","No herbivory",18073
+"G2C6L001","G2","Wild progenitor","Control","Drained","No herbivory",19845
+"G2F1L001","G2","Wild progenitor","Flooding","Flooded","No herbivory",28042
+"G2F2L001","G2","Wild progenitor","Flooding","Flooded","No herbivory",21471
+"G2F3L001","G2","Wild progenitor","Flooding","Flooded","No herbivory",21509
+"G2F4L001","G2","Wild progenitor","Flooding","Flooded","No herbivory",27096
+"G2F5L001","G2","Wild progenitor","Flooding","Flooded","No herbivory",15350
+"G2F6L001","G2","Wild progenitor","Flooding","Flooded","No herbivory",19289
+"G2FH1L001","G2","Wild progenitor","Dual stress","Flooded","Herbivory",19554
+"G2FH3L001","G2","Wild progenitor","Dual stress","Flooded","Herbivory",17703
+"G2FH4L001","G2","Wild progenitor","Dual stress","Flooded","Herbivory",19095
+"G2FH5L001","G2","Wild progenitor","Dual stress","Flooded","Herbivory",16649
+"G2FH6L001","G2","Wild progenitor","Dual stress","Flooded","Herbivory",27876
+"G2H1L001","G2","Wild progenitor","Herbivory","Drained","Herbivory",9609
+"G2H2L001","G2","Wild progenitor","Herbivory","Drained","Herbivory",33483
+"G2H3L001","G2","Wild progenitor","Herbivory","Drained","Herbivory",37303
+"G2H4L001","G2","Wild progenitor","Herbivory","Drained","Herbivory",26174
+"G2H5L001","G2","Wild progenitor","Herbivory","Drained","Herbivory",21903
+"G2H6L001","G2","Wild progenitor","Herbivory","Drained","Herbivory",22020
+"G3C1L001","G3","Wild relative","Control","Drained","No herbivory",21185
+"G3C2L001","G3","Wild relative","Control","Drained","No herbivory",20968
+"G3C3L001","G3","Wild relative","Control","Drained","No herbivory",29488
+"G3C4L001","G3","Wild relative","Control","Drained","No herbivory",22131
+"G3C5L001","G3","Wild relative","Control","Drained","No herbivory",21429
+"G3C6L001","G3","Wild relative","Control","Drained","No herbivory",31640
+"G3F1L001","G3","Wild relative","Flooding","Flooded","No herbivory",24543
+"G3F2L001","G3","Wild relative","Flooding","Flooded","No herbivory",31613
+"G3F3L001","G3","Wild relative","Flooding","Flooded","No herbivory",29647
+"G3F4L001","G3","Wild relative","Flooding","Flooded","No herbivory",36087
+"G3F5L001","G3","Wild relative","Flooding","Flooded","No herbivory",29160
+"G3F6L001","G3","Wild relative","Flooding","Flooded","No herbivory",33593
+"G3FH2L001","G3","Wild relative","Dual stress","Flooded","Herbivory",41020
+"G3FH3L001","G3","Wild relative","Dual stress","Flooded","Herbivory",29549
+"G3FH4L001","G3","Wild relative","Dual stress","Flooded","Herbivory",26781
+"G3FH5L001","G3","Wild relative","Dual stress","Flooded","Herbivory",14977
+"G3FH6L001","G3","Wild relative","Dual stress","Flooded","Herbivory",34289
+"G3H1L001","G3","Wild relative","Herbivory","Drained","Herbivory",37167
+"G3H2L001","G3","Wild relative","Herbivory","Drained","Herbivory",30051
+"G3H3L001","G3","Wild relative","Herbivory","Drained","Herbivory",24144
+"G3H4L001","G3","Wild relative","Herbivory","Drained","Herbivory",22035
+"G3H5L001","G3","Wild relative","Herbivory","Drained","Herbivory",15700
+"G3H6L001","G3","Wild relative","Herbivory","Drained","Herbivory",27911
+"G4C1L001","G4","Wild relative","Control","Drained","No herbivory",33700
+"G4C2L001","G4","Wild relative","Control","Drained","No herbivory",22496
+"G4C3L001","G4","Wild relative","Control","Drained","No herbivory",27552
+"G4C4L001","G4","Wild relative","Control","Drained","No herbivory",26612
+"G4C5L001","G4","Wild relative","Control","Drained","No herbivory",25128
+"G4C6L001","G4","Wild relative","Control","Drained","No herbivory",20757
+"G4F1L001","G4","Wild relative","Flooding","Flooded","No herbivory",22649
+"G4F2L001","G4","Wild relative","Flooding","Flooded","No herbivory",29153
+"G4F3L001","G4","Wild relative","Flooding","Flooded","No herbivory",33207
+"G4F4L001","G4","Wild relative","Flooding","Flooded","No herbivory",38460
+"G4F5L001","G4","Wild relative","Flooding","Flooded","No herbivory",51093
+"G4F6L001","G4","Wild relative","Flooding","Flooded","No herbivory",36398
+"G4FH1L001","G4","Wild relative","Dual stress","Flooded","Herbivory",29862
+"G4FH2L001","G4","Wild relative","Dual stress","Flooded","Herbivory",22326
+"G4FH3L001","G4","Wild relative","Dual stress","Flooded","Herbivory",28773
+"G4FH4L001","G4","Wild relative","Dual stress","Flooded","Herbivory",30427
+"G4FH5L001","G4","Wild relative","Dual stress","Flooded","Herbivory",30141
+"G4FH6L001","G4","Wild relative","Dual stress","Flooded","Herbivory",37890
+"G4H1L001","G4","Wild relative","Herbivory","Drained","Herbivory",28484
+"G4H2L001","G4","Wild relative","Herbivory","Drained","Herbivory",25775
+"G4H3L001","G4","Wild relative","Herbivory","Drained","Herbivory",31371
+"G4H4L001","G4","Wild relative","Herbivory","Drained","Herbivory",23845
+"G4H5L001","G4","Wild relative","Herbivory","Drained","Herbivory",29919
+"G4H6L001","G4","Wild relative","Herbivory","Drained","Herbivory",40385
+"G5C1L001","G5","Mexican landrace","Control","Drained","No herbivory",32183
+"G5C2L001","G5","Mexican landrace","Control","Drained","No herbivory",51480
+"G5C3L001","G5","Mexican landrace","Control","Drained","No herbivory",34004
+"G5C4L001","G5","Mexican landrace","Control","Drained","No herbivory",35936
+"G5C5L001","G5","Mexican landrace","Control","Drained","No herbivory",24771
+"G5C6L001","G5","Mexican landrace","Control","Drained","No herbivory",38060
+"G5F1L001","G5","Mexican landrace","Flooding","Flooded","No herbivory",34029
+"G5F2L001","G5","Mexican landrace","Flooding","Flooded","No herbivory",28102
+"G5F3L001","G5","Mexican landrace","Flooding","Flooded","No herbivory",24570
+"G5F4L001","G5","Mexican landrace","Flooding","Flooded","No herbivory",46339
+"G5F5L001","G5","Mexican landrace","Flooding","Flooded","No herbivory",42648
+"G5F6L001","G5","Mexican landrace","Flooding","Flooded","No herbivory",33534
+"G5FH1L001","G5","Mexican landrace","Dual stress","Flooded","Herbivory",40551
+"G5FH2L001","G5","Mexican landrace","Dual stress","Flooded","Herbivory",39959
+"G5FH3L001","G5","Mexican landrace","Dual stress","Flooded","Herbivory",32037
+"G5FH4L001","G5","Mexican landrace","Dual stress","Flooded","Herbivory",26492
+"G5FH5L001","G5","Mexican landrace","Dual stress","Flooded","Herbivory",26951
+"G5FH6L001","G5","Mexican landrace","Dual stress","Flooded","Herbivory",31679
+"G5H1L001","G5","Mexican landrace","Herbivory","Drained","Herbivory",29062
+"G5H2L001","G5","Mexican landrace","Herbivory","Drained","Herbivory",11058
+"G5H3L001","G5","Mexican landrace","Herbivory","Drained","Herbivory",36168
+"G5H4L001","G5","Mexican landrace","Herbivory","Drained","Herbivory",28244
+"G5H5L001","G5","Mexican landrace","Herbivory","Drained","Herbivory",31260
+"G5H6L001","G5","Mexican landrace","Herbivory","Drained","Herbivory",53031
+"G6C1L001","G6","American landrace","Control","Drained","No herbivory",50301
+"G6C2L001","G6","American landrace","Control","Drained","No herbivory",34362
+"G6C3L001","G6","American landrace","Control","Drained","No herbivory",43175
+"G6C4L001","G6","American landrace","Control","Drained","No herbivory",38337
+"G6C5L001","G6","American landrace","Control","Drained","No herbivory",33314
+"G6C6L001","G6","American landrace","Control","Drained","No herbivory",29024
+"G6F1L001","G6","American landrace","Flooding","Flooded","No herbivory",28171
+"G6F2L001","G6","American landrace","Flooding","Flooded","No herbivory",24925
+"G6F3L001","G6","American landrace","Flooding","Flooded","No herbivory",42932
+"G6F4L001","G6","American landrace","Flooding","Flooded","No herbivory",36185
+"G6F5L001","G6","American landrace","Flooding","Flooded","No herbivory",43468
+"G6F6L001","G6","American landrace","Flooding","Flooded","No herbivory",52118
+"G6FH1L001","G6","American landrace","Dual stress","Flooded","Herbivory",53511
+"G6FH2L001","G6","American landrace","Dual stress","Flooded","Herbivory",38902
+"G6FH3L001","G6","American landrace","Dual stress","Flooded","Herbivory",45558
+"G6FH4L001","G6","American landrace","Dual stress","Flooded","Herbivory",26466
+"G6FH5L001","G6","American landrace","Dual stress","Flooded","Herbivory",40615
+"G6FH6L001","G6","American landrace","Dual stress","Flooded","Herbivory",26763
+"G6H1L001","G6","American landrace","Herbivory","Drained","Herbivory",27443
+"G6H2L001","G6","American landrace","Herbivory","Drained","Herbivory",26146
+"G6H3L001","G6","American landrace","Herbivory","Drained","Herbivory",50836
+"G6H4L001","G6","American landrace","Herbivory","Drained","Herbivory",45836
+"G6H5L001","G6","American landrace","Herbivory","Drained","Herbivory",39073
+"G6H6L001","G6","American landrace","Herbivory","Drained","Herbivory",40069
+"G7C1L001","G7","American landrace","Control","Drained","No herbivory",40606
+"G7C2L001","G7","American landrace","Control","Drained","No herbivory",36150
+"G7C3L001","G7","American landrace","Control","Drained","No herbivory",31866
+"G7C4L001","G7","American landrace","Control","Drained","No herbivory",39949
+"G7F1L001","G7","American landrace","Flooding","Flooded","No herbivory",55165
+"G7F2L001","G7","American landrace","Flooding","Flooded","No herbivory",38291
+"G7F5L001","G7","American landrace","Flooding","Flooded","No herbivory",61500
+"G7F6L001","G7","American landrace","Flooding","Flooded","No herbivory",46508
+"G7FH1L001","G7","American landrace","Dual stress","Flooded","Herbivory",40172
+"G7FH3L001","G7","American landrace","Dual stress","Flooded","Herbivory",20345
+"G7FH4L001","G7","American landrace","Dual stress","Flooded","Herbivory",35317
+"G7FH5L001","G7","American landrace","Dual stress","Flooded","Herbivory",47848
+"G7FH6L001","G7","American landrace","Dual stress","Flooded","Herbivory",50115
+"G7H2L001","G7","American landrace","Herbivory","Drained","Herbivory",38378
+"G7H3L001","G7","American landrace","Herbivory","Drained","Herbivory",31750
+"G7H4L001","G7","American landrace","Herbivory","Drained","Herbivory",35337
+"G7H5L001","G7","American landrace","Herbivory","Drained","Herbivory",46577
+"G7H6L001","G7","American landrace","Herbivory","Drained","Herbivory",41861
+"G8C1L001","G8","Inbred landrace","Control","Drained","No herbivory",41967
+"G8C2L001","G8","Inbred landrace","Control","Drained","No herbivory",31215
+"G8C3L001","G8","Inbred landrace","Control","Drained","No herbivory",34610
+"G8C4L001","G8","Inbred landrace","Control","Drained","No herbivory",29938
+"G8C5L001","G8","Inbred landrace","Control","Drained","No herbivory",39532
+"G8C6L001","G8","Inbred landrace","Control","Drained","No herbivory",25577
+"G8F1L001","G8","Inbred landrace","Flooding","Flooded","No herbivory",43850
+"G8F2L001","G8","Inbred landrace","Flooding","Flooded","No herbivory",46971
+"G8F3L001","G8","Inbred landrace","Flooding","Flooded","No herbivory",36863
+"G8F4L001","G8","Inbred landrace","Flooding","Flooded","No herbivory",43235
+"G8F5L001","G8","Inbred landrace","Flooding","Flooded","No herbivory",39591
+"G8F6L001","G8","Inbred landrace","Flooding","Flooded","No herbivory",45720
+"G8FH1L001","G8","Inbred landrace","Dual stress","Flooded","Herbivory",45821
+"G8FH2L001","G8","Inbred landrace","Dual stress","Flooded","Herbivory",23688
+"G8FH3L001","G8","Inbred landrace","Dual stress","Flooded","Herbivory",32715
+"G8FH4L001","G8","Inbred landrace","Dual stress","Flooded","Herbivory",49854
+"G8FH5L001","G8","Inbred landrace","Dual stress","Flooded","Herbivory",40685
+"G8FH6L001","G8","Inbred landrace","Dual stress","Flooded","Herbivory",51177
+"G8H1L001","G8","Inbred landrace","Herbivory","Drained","Herbivory",46899
+"G8H2L001","G8","Inbred landrace","Herbivory","Drained","Herbivory",31787
+"G8H3L001","G8","Inbred landrace","Herbivory","Drained","Herbivory",46477
+"G8H4L001","G8","Inbred landrace","Herbivory","Drained","Herbivory",34295
+"G8H5L001","G8","Inbred landrace","Herbivory","Drained","Herbivory",49487
+"G8H6L001","G8","Inbred landrace","Herbivory","Drained","Herbivory",38512
+"G9C1L001","G9","Inbred modern","Control","Drained","No herbivory",33552
+"G9C2L001","G9","Inbred modern","Control","Drained","No herbivory",45622
+"G9C3L001","G9","Inbred modern","Control","Drained","No herbivory",36845
+"G9C4L001","G9","Inbred modern","Control","Drained","No herbivory",17873
+"G9C5L001","G9","Inbred modern","Control","Drained","No herbivory",17600
+"G9C6L001","G9","Inbred modern","Control","Drained","No herbivory",21380
+"G9F1L001","G9","Inbred modern","Flooding","Flooded","No herbivory",17595
+"G9F2L001","G9","Inbred modern","Flooding","Flooded","No herbivory",17872
+"G9F3L001","G9","Inbred modern","Flooding","Flooded","No herbivory",31568
+"G9F4L001","G9","Inbred modern","Flooding","Flooded","No herbivory",38984
+"G9F5L001","G9","Inbred modern","Flooding","Flooded","No herbivory",35926
+"G9F6L001","G9","Inbred modern","Flooding","Flooded","No herbivory",27349
+"G9FH1L001","G9","Inbred modern","Dual stress","Flooded","Herbivory",39016
+"G9FH2L001","G9","Inbred modern","Dual stress","Flooded","Herbivory",33997
+"G9FH3L001","G9","Inbred modern","Dual stress","Flooded","Herbivory",18320
+"G9FH4L001","G9","Inbred modern","Dual stress","Flooded","Herbivory",26380
+"G9FH5L001","G9","Inbred modern","Dual stress","Flooded","Herbivory",29757
+"G9FH6L001","G9","Inbred modern","Dual stress","Flooded","Herbivory",41607
+"G9H1L001","G9","Inbred modern","Herbivory","Drained","Herbivory",43806
+"G9H2L001","G9","Inbred modern","Herbivory","Drained","Herbivory",25662
+"G9H3L001","G9","Inbred modern","Herbivory","Drained","Herbivory",28985
+"G9H4L001","G9","Inbred modern","Herbivory","Drained","Herbivory",19733
+"G9H5L001","G9","Inbred modern","Herbivory","Drained","Herbivory",40498
+"G10C1L001","G10","Conventional hybrid","Control","Drained","No herbivory",21682
+"G10C2L001","G10","Conventional hybrid","Control","Drained","No herbivory",25478
+"G10C3L001","G10","Conventional hybrid","Control","Drained","No herbivory",22452
+"G10C4L001","G10","Conventional hybrid","Control","Drained","No herbivory",20360
+"G10C5L001","G10","Conventional hybrid","Control","Drained","No herbivory",31391
+"G10C6L001","G10","Conventional hybrid","Control","Drained","No herbivory",28015
+"G10F1L001","G10","Conventional hybrid","Flooding","Flooded","No herbivory",37522
+"G10F2L001","G10","Conventional hybrid","Flooding","Flooded","No herbivory",20149
+"G10F3L001","G10","Conventional hybrid","Flooding","Flooded","No herbivory",33193
+"G10F4L001","G10","Conventional hybrid","Flooding","Flooded","No herbivory",29423
+"G10F5L001","G10","Conventional hybrid","Flooding","Flooded","No herbivory",22517
+"G10F6L001","G10","Conventional hybrid","Flooding","Flooded","No herbivory",20253
+"G10FH1L001","G10","Conventional hybrid","Dual stress","Flooded","Herbivory",20004
+"G10FH2L001","G10","Conventional hybrid","Dual stress","Flooded","Herbivory",13660
+"G10FH3L001","G10","Conventional hybrid","Dual stress","Flooded","Herbivory",27010
+"G10FH4L001","G10","Conventional hybrid","Dual stress","Flooded","Herbivory",22312
+"G10FH5L001","G10","Conventional hybrid","Dual stress","Flooded","Herbivory",25654
+"G10FH6L001","G10","Conventional hybrid","Dual stress","Flooded","Herbivory",29103
+"G10H1L001","G10","Conventional hybrid","Herbivory","Drained","Herbivory",33497
+"G10H2L001","G10","Conventional hybrid","Herbivory","Drained","Herbivory",28528
+"G10H3L001","G10","Conventional hybrid","Herbivory","Drained","Herbivory",22778
+"G10H4L001","G10","Conventional hybrid","Herbivory","Drained","Herbivory",21210
+"G10H5L001","G10","Conventional hybrid","Herbivory","Drained","Herbivory",28227
+"G10H6L001","G10","Conventional hybrid","Herbivory","Drained","Herbivory",17918

@@ -1,0 +1,12 @@
+"item","est","lo","hi","P"
+"control: change per class (%)",-8.68604957305783,-12.2258367825677,-5.00350858465325,0.000753598390978037
+"response slope, Flooding - Control (% per class)",0.850911494992901,-2.27145324908594,4.07303380141344,0.581702773856748
+"response slope, Herbivory - Control (% per class)",0.68549855195259,-2.43169056882582,3.90227808350421,0.656519608801354
+"response slope, Dual stress - Control (% per class)",0.394342309312301,-2.78153751475034,3.67397004708445,0.801772364194556
+"same, over the whole gradient (6 classes), Flooding - Control (%)",5.21531662191106,-12.8778379482598,27.0659794378676,0.581702773856748
+"same, over the whole gradient (6 classes), Herbivory - Control (%)",4.18412511559398,-13.7314139172126,25.8202135790822,0.656519608801354
+"same, over the whole gradient (6 classes), Dual stress - Control (%)",2.38950274279197,-15.5708357229952,24.1704849466517,0.801772364194556
+"control slope, leave-one-genotype-out range (% per class); P = largest",NA,-10.8063512444032,-7.80155304279804,0.00315853415119053
+"variance share, Genotype:Treatment (%)",0,NA,NA,NA
+"variance share, Genotype (%)",36.3626608579904,NA,NA,NA
+"variance share, Residual (%)",63.6373391420096,NA,NA,NA

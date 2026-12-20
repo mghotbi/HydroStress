@@ -174,3 +174,68 @@ Copyright © 2025–2026 Mitra Ghotbi. All rights reserved. The data and code ma
 
 **Mitra Ghotbi**, Botanical Institute and Institute of Plant Nutrition and Soil Science, Kiel University, Germany
 ORCID [0000-0001-9185-9993](https://orcid.org/0000-0001-9185-9993)
+
+## Fig. 4f — genera responding to waterlogging
+
+Panel f of Fig. 4 in the proposal. The three genera of each marker with the largest
+significant change between drained control and waterlogged rhizospheres, linked to the
+seven domestication classes.
+
+| Item | File |
+|---|---|
+| Figure | [`figures/Fig4f_waterlogging_responders.pdf`](figures/Fig4f_waterlogging_responders.pdf), `.png` |
+| Drawing code | [`analysis/python/04_fig4f_panel.py`](analysis/python/04_fig4f_panel.py) |
+| Differential abundance | [`analysis/R/04_genus_differential_abundance.R`](analysis/R/04_genus_differential_abundance.R) → [`results/genus_da_flooding.csv`](results/genus_da_flooding.csv) |
+| Statistics quoted in the text | [`analysis/R/05_fig4f_checks.R`](analysis/R/05_fig4f_checks.R) → [`results/fig4f_checks.txt`](results/fig4f_checks.txt) |
+| Values drawn | [`results/fig4f_class_means.csv`](results/fig4f_class_means.csv), [`results/fig4f_responders.csv`](results/fig4f_responders.csv) |
+
+Selection: genera averaging at least 1% of reads in their marker library, tested with
+linear mixed models on centred log-ratio abundances with genotype as a random effect
+(14 acdS genera tested; Acidovorax q = 0.0001, Methylibium q = 0.0002, Variovorax
+q = 0.0005, Agromyces q = 0.025). Bar heights and ribbon widths are each genus's share
+of all reads in its marker library, as the mean of the seven classes weighted equally.
+One linear scale is used throughout, so a given percentage has the same width
+everywhere. The class bars span separate marker libraries and have no meaning as totals.
+
+Class-weighted means drawn in the panel: Acidovorax 17.3% to 8.6%, Methylibium 9.7% to
+4.3%, Variovorax 4.0% to 1.5%, Agromyces 5.2% to 13.0%, Trichocladium 12.2% to 2.9%.
+Saccharopolyspora along the gradient under control: rho = -0.855, P = 0.0035 (n = 10
+genotypes, CLR means).
+
+## Figures of the proposal
+
+| Proposal figure | In this repository |
+|---|---|
+| Fig. 1, design of the preliminary experiment | `figures/Fig1_experimental_design.*` (schematic, BioRender; no code; the version used in the proposal, 20 Dec 2026) |
+| Fig. 2, rhizosphere redox chemistry | `figures/Fig2_soil_redox.*` — `analysis/python/03_figures.py`, `analysis/R/03_soil_plant_gams.R` |
+| Fig. 3, leaf chlorophyll | `figures/Fig3_leaf_chlorophyll.*` — same scripts |
+| Fig. 4a–e, rhizosphere microbiome | `figures/Fig4_rhizosphere_microbiome.*` — `analysis/R/01_microbiome.R`, `analysis/R/02_richness_mixed_models.R`, `analysis/python/02_exact_spearman_microbiome.py`, `03_figures.py` |
+| Fig. 4f, waterlogging responders | `figures/Fig4f_waterlogging_responders.*` — `analysis/python/04_fig4f_panel.py` and the scripts above |
+| Fig. 5, experimental design of the proposed project | schematic in the proposal (BioRender); not a data figure, so not held here |
+
+## Figure-building pipeline and its intermediate tables
+
+`analysis/figure_build/` holds the scripts that build the soil, plant and microbiome
+figures, in R and in Python, together with the shared style and helper modules. The
+tables they read and write are in `fig_data/`, and the legends as drafted are in
+`docs/figure_legends.md`.
+
+Note on numbering: in this pipeline the files are named for the order used while the
+figures were being built — `Fig1_soil`, `Fig2_plant`, `Fig3_microbiome`. In the proposal
+these are Fig. 2, Fig. 3 and Fig. 4 respectively.
+
+| Pipeline file | Proposal figure |
+|---|---|
+| `R/fig1_final.R`, `python/fig1_final.py`, `fig_data/fig1_*.csv` | Fig. 2, rhizosphere redox chemistry |
+| `R/fig_plant_final.R`, `python/fig_plant_final.py`, `fig_data/spad_*.csv`, `plant_*.csv` | Fig. 3, leaf chlorophyll |
+| `R/fig2_final.R`, `python/fig2_final.py`, `fig_data/alpha_*.csv`, `bray_*.csv`, `meta_*.csv`, `gam_*.csv` | Fig. 4a–e, rhizosphere microbiome |
+| `python/permanova.py`, `fig_data/microbiome_stats.csv` | the variance partition in Fig. 4d |
+| `R/gradient_gams.R`, `R/soil_dual_stats.R`, `R/spad_deep_stats.R`, `R/plant_stats.R`, `R/microbiome_stats.R` | the GAM fits and exact tests quoted in section 1.2 |
+
+### Co-abundance networks
+
+`fig_data/*.network.graphml` and `fig_data/*.zi_pi.csv` hold the SPIEC-EASI networks of
+the four groups. They support the sentence in section 1.2 on network connectivity:
+mean degree 11.23 for Wild, 8.58 Landrace, 7.62 Hybrid, 7.24 Inbred — the "11.2 against
+7.2-8.6" of the text (nodes and edges: Wild 636/3,570; Landrace 473/2,028; Hybrid
+381/1,451; Inbred 393/1,422).
