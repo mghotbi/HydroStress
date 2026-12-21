@@ -126,9 +126,11 @@ HydroStress/
 │   ├── R/                       community statistics, mixed models, GAMs
 │   └── python/                  exact rank tests and figures
 ├── results/                     tables written by the analysis scripts
-├── figures/                     Figures 1–4 (PNG and PDF)
+├── figures/                     Figures 1–4 (PNG and PDF), Fig. 4f also as an interactive page
 └── docs/
     ├── data_dictionary.md       every column of every data file
+    ├── figure_legends.md        the legend of every figure, as published
+    ├── maintaining.md           publishing notes, including the interactive page
     └── methods.md               sampling, sequencing and statistics
 ```
 
@@ -180,6 +182,16 @@ ORCID [0000-0001-9185-9993](https://orcid.org/0000-0001-9185-9993)
 Panel f of Fig. 4 in the proposal. The three genera of each marker with the largest
 significant change between drained control and waterlogged rhizospheres, linked to the
 seven domestication classes.
+
+<p align="center">
+  <a href="https://mghotbi.github.io/HydroStress/figures/Fig4f_waterlogging_responders.html">
+    <img alt="Genera responding to waterlogging across the maize domestication gradient"
+         src="figures/preview/Fig4f_preview.png" width="760">
+  </a><br>
+  <b><a href="https://mghotbi.github.io/HydroStress/figures/Fig4f_waterlogging_responders.html">Open the interactive version</a></b> —
+  hover a ribbon, a class arc or a taxon to trace it, click to hold the selection, and read the
+  seven class percentages in the side table. The page is self-contained and works offline.
+</p>
 
 | Item | File |
 |---|---|
