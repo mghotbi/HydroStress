@@ -183,8 +183,8 @@ seven domestication classes.
 
 | Item | File |
 |---|---|
-| Figure | [`figures/Fig4f_waterlogging_responders.pdf`](figures/Fig4f_waterlogging_responders.pdf), `.png`, `.svg` |
-| Drawing code | [`analysis/python/04_fig4f_panel.py`](analysis/python/04_fig4f_panel.py) — self-contained; `--csv results/fig4f_class_means.csv` reproduces it from the table |
+| Figure | [`figures/Fig4f_waterlogging_responders.pdf`](figures/Fig4f_waterlogging_responders.pdf), `.png`, `.svg`, and `.html`, a stand-alone offline page in which each ribbon, class and taxon can be traced and its values read |
+| Drawing code | [`analysis/python/04_fig4f_panel.py`](analysis/python/04_fig4f_panel.py) — self-contained; `--csv results/fig4f_class_means.csv` reproduces it from the table, and `--class-ring outer` places the class ring outside the taxon ring |
 | Differential abundance | [`analysis/R/04_genus_differential_abundance.R`](analysis/R/04_genus_differential_abundance.R) → [`results/genus_da_flooding.csv`](results/genus_da_flooding.csv) |
 | Statistics quoted in the text | [`analysis/R/05_fig4f_checks.R`](analysis/R/05_fig4f_checks.R) → [`results/fig4f_checks.txt`](results/fig4f_checks.txt) |
 | Values drawn | [`results/fig4f_class_means.csv`](results/fig4f_class_means.csv), [`results/fig4f_responders.csv`](results/fig4f_responders.csv) |
@@ -193,7 +193,11 @@ Selection: genera averaging at least 1% of reads in their marker library, tested
 linear mixed models on centred log-ratio abundances with genotype as a random effect
 (14 acdS genera tested; Acidovorax q = 0.0001, Methylibium q = 0.0002, Variovorax
 q = 0.0005, Agromyces q = 0.025). The figure is a chord diagram: host classes on the left arc, the nine taxa on the
-right, each taxon with a control and a flooding sector in that order. Sector and ribbon
+right, each taxon with a control and a flooding sector in that order. Each taxon sector
+is built in three bands: an inner stripe marking the treatment, a ring giving that
+sector's composition across the seven classes in the Fig. 1 colours, and the taxon
+colour band carrying the printed mean. Band thicknesses are the `TRT_BAND` and
+`CLASS_BAND` constants at the top of the script. Sector and ribbon
 widths are each genus's share of all reads in its marker library, as the mean of the
 seven classes weighted equally; one angular scale is used throughout, so a given
 percentage has the same width everywhere. Grey ribbons are control and blue ribbons
