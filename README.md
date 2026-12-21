@@ -215,6 +215,13 @@ genotypes, CLR means).
 | Fig. 4a–e, rhizosphere microbiome | `figures/Fig4_rhizosphere_microbiome.*` — `analysis/R/01_microbiome.R`, `analysis/R/02_richness_mixed_models.R`, `analysis/python/02_exact_spearman_microbiome.py`, `03_figures.py` |
 | Fig. 4f, waterlogging responders | `figures/Fig4f_waterlogging_responders.*` — `analysis/python/04_fig4f_panel.py` and the scripts above |
 | Fig. 5, experimental design of the proposed project | schematic in the proposal (BioRender); not a data figure, so not held here |
+| Supplementary, genus response to waterlogging | `figures/FigS1_genus_da_flooding.*` — `analysis/python/05_figS1_da_volcano.py`, from `results/genus_da_flooding.csv` |
+
+`FigS1` shows every genus tested for a control-versus-flooding difference, as centred
+log-ratio effect against significance, with the nine genera of Fig. 4f labelled: 567
+16S genera tested and 288 significant at q < 0.05, 93 ITS with 6, 15 nosZ with 3, and
+26 acdS with 8. It is not part of the proposal; it documents the selection behind
+Fig. 4f.
 
 ## Figure-building pipeline and its intermediate tables
 

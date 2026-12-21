@@ -257,6 +257,7 @@ def draw(a, stem, dpi=600, shrink=CURVE_FACTOR, stripe=True):
     setup(348.)
     ax.set_aspect('equal')
     ax.add_patch(Circle(O,R+1.75,fc='none',ec='#b5c1c6',lw=.49,zorder=4))
+    label(7.,13.,'f',12.5,True,al='left',idx='panel_letter')   # panel letter, as a-e in Fig. 4
     # A single angular scale preserves every class-by-taxon percentage.
     angle_scale=span/a.sum()
     sc=r*radians(angle_scale)

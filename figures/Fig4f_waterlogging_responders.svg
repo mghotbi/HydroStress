@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-21T10:01:23.174278</dc:date>
+    <dc:date>2026-12-21T10:07:08.407044</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -1851,6 +1851,9 @@ L 470.889764 233
     <path d="M 365 291.3 
 L 470.889764 291.3 
 " clip-path="url(#p4da02e6910)" style="fill: none; stroke: #a2afb5; stroke-width: 0.55"/>
+   </g>
+   <g id="panel_letter">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: start; fill: #152530" x="7" y="16.234863" transform="rotate(-0 7 16.234863)">f</text>
    </g>
    <g id="host_0_0">
     <text style="font-weight: 700; font-size: 10.25px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #ffffff" x="127.204615" y="30.198016" transform="rotate(-0 127.204615 30.198016)">WP</text>
