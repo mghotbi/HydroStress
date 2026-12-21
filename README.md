@@ -183,8 +183,8 @@ seven domestication classes.
 
 | Item | File |
 |---|---|
-| Figure | [`figures/Fig4f_waterlogging_responders.pdf`](figures/Fig4f_waterlogging_responders.pdf), `.png` |
-| Drawing code | [`analysis/python/04_fig4f_panel.py`](analysis/python/04_fig4f_panel.py) |
+| Figure | [`figures/Fig4f_waterlogging_responders.pdf`](figures/Fig4f_waterlogging_responders.pdf), `.png`, `.svg` |
+| Drawing code | [`analysis/python/04_fig4f_panel.py`](analysis/python/04_fig4f_panel.py) — self-contained; `--csv results/fig4f_class_means.csv` reproduces it from the table |
 | Differential abundance | [`analysis/R/04_genus_differential_abundance.R`](analysis/R/04_genus_differential_abundance.R) → [`results/genus_da_flooding.csv`](results/genus_da_flooding.csv) |
 | Statistics quoted in the text | [`analysis/R/05_fig4f_checks.R`](analysis/R/05_fig4f_checks.R) → [`results/fig4f_checks.txt`](results/fig4f_checks.txt) |
 | Values drawn | [`results/fig4f_class_means.csv`](results/fig4f_class_means.csv), [`results/fig4f_responders.csv`](results/fig4f_responders.csv) |
@@ -192,10 +192,13 @@ seven domestication classes.
 Selection: genera averaging at least 1% of reads in their marker library, tested with
 linear mixed models on centred log-ratio abundances with genotype as a random effect
 (14 acdS genera tested; Acidovorax q = 0.0001, Methylibium q = 0.0002, Variovorax
-q = 0.0005, Agromyces q = 0.025). Bar heights and ribbon widths are each genus's share
-of all reads in its marker library, as the mean of the seven classes weighted equally.
-One linear scale is used throughout, so a given percentage has the same width
-everywhere. The class bars span separate marker libraries and have no meaning as totals.
+q = 0.0005, Agromyces q = 0.025). The figure is a chord diagram: host classes on the left arc, the nine taxa on the
+right, each taxon with a control and a flooding sector in that order. Sector and ribbon
+widths are each genus's share of all reads in its marker library, as the mean of the
+seven classes weighted equally; one angular scale is used throughout, so a given
+percentage has the same width everywhere. Grey ribbons are control and blue ribbons
+flooding, drawn at different opacities so the two separate at a glance. The taxon
+sectors span separate marker libraries and have no meaning as totals.
 
 Class-weighted means drawn in the panel: Acidovorax 17.3% to 8.6%, Methylibium 9.7% to
 4.3%, Variovorax 4.0% to 1.5%, Agromyces 5.2% to 13.0%, Trichocladium 12.2% to 2.9%.
